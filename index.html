@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Avisha's Computer Science Engineering portfolio, resume and bio-data.">
+  <title>Avisha | Computer Science Engineering Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#home" data-page="home">Avisha<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a href="#home" data-page="home" class="nav-link active">Home</a>
+        <a href="#resume" data-page="resume" class="nav-link">Resume</a>
+        <a href="#biodata" data-page="biodata" class="nav-link">Bio-data</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="page-home" class="page home-page active-page">
+      <div class="home-grid" aria-hidden="true"></div>
+      <div class="orb orb-one" aria-hidden="true"></div>
+      <div class="orb orb-two" aria-hidden="true"></div>
+      <div class="ring ring-one" aria-hidden="true"></div>
+      <div class="ring ring-two" aria-hidden="true"></div>
+
+      <div class="home-content reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> PORTFOLIO</p>
+        <h1>Avisha<span class="accent-dot">.</span></h1>
+        <h2>Computer Science Engineering Student</h2>
+        <p class="college">SMVITM, Bantakal</p>
+        <p class="intro">I'm Avisha, a Computer Science and Engineering student interested in software development, programming, problem-solving and exploring new technologies.</p>
+        <div class="home-actions">
+          <button class="btn btn-primary" data-go="resume">View Resume <span aria-hidden="true">↗</span></button>
+          <button class="btn btn-outline" data-go="biodata">View Bio-data <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+      <div class="home-side-note" aria-hidden="true">COMPUTER SCIENCE &amp; ENGINEERING</div>
+      <div class="home-bottom"><span>01 / 03</span><span class="scroll-line"></span><span>SCROLL TO EXPLORE</span></div>
+    </section>
+
+    <section id="page-resume" class="page document-page">
+      <div class="document-shell">
+        <div class="document-top reveal">
+          <div>
+            <p class="section-kicker">PROFILE / 01</p>
+            <h1 class="page-title">My <span>Resume</span></h1>
+            <p class="page-subtitle">Education, projects and technical skills.</p>
+          </div>
+          <button class="btn btn-dark print-button" onclick="window.print()">Print / Save PDF <span aria-hidden="true">↓</span></button>
+        </div>
+
+        <article class="resume-sheet reveal">
+          <div class="resume-heading">
+            <div>
+              <h2>AVISHA</h2>
+              <p class="contact-line"><a href="mailto:avishapoojary505@gmail.com">avishapoojary505@gmail.com</a><span class="contact-separator">•</span>Brahmavar</p>
+            </div>
+            <div class="resume-mark">A<span>.</span></div>
+          </div>
+
+          <div class="resume-section">
+            <h3>ABOUT ME</h3>
+            <p>Computer Science Engineering student interested in software development and emerging technologies. Familiar with Java, C, Kotlin and Python, with a basic understanding of programming concepts and problem-solving. Gained practical experience through academic projects, Android application development and teamwork. Eager to learn, strengthen technical skills and gain industry exposure.</p>
+          </div>
+
+          <div class="resume-section">
+            <h3>EDUCATION</h3>
+            <div class="education-item">
+              <div class="item-heading"><h4>Bachelor of Engineering in Computer Science</h4><span>2024–Present</span></div>
+              <p>SMVITM, Bantakal</p>
+            </div>
+            <div class="education-item">
+              <div class="item-heading"><h4>Pre-University Course</h4><span>2024</span></div>
+              <p>PRN Amratha Bharathi PU College, Hebri</p>
+              <p>Percentage: 91%</p>
+            </div>
+            <div class="education-item">
+              <div class="item-heading"><h4>SSLC</h4><span>2022</span></div>
+              <p>Karnataka Public School, Kokkarne</p>
+              <p>Percentage: 94%</p>
+            </div>
+          </div>
+
+          <div class="resume-section">
+            <h3>PROJECTS</h3>
+            <div class="project-item">
+              <h4>Live Video Call Deepfake Detection System</h4>
+              <p>An Android application that supports video calls and analyzes incoming audio to identify possible AI-generated or manipulated speech. Uses Kotlin, Jetpack Compose, WebRTC, Firebase, Flask and a pretrained AASIST audio detection model.</p>
+            </div>
+            <div class="project-item">
+              <h4>NariSuraksha – Women Safety Android App</h4>
+              <p>An Android safety application with SOS alerts, live location sharing, one-tap calls to family or police, and emergency contact management. Developed using Kotlin, XML, Firebase and Google Location Services.</p>
+            </div>
+            <div class="project-item">
+              <h4>Question Paper Repository</h4>
+              <p>A Flask-based web application for managing and accessing college question papers. Users can search by subject and year, view recently added papers and download PDFs.</p>
+            </div>
+          </div>
+
+          <div class="resume-section">
+            <h3>PARTICIPATION</h3>
+            <p><strong>HACKHOTSAVA 2025</strong> – Participated in HACKHOTSAVA 2025, a national-level hackathon organized by SMVITM, Bantakal.</p>
+          </div>
+
+          <div class="resume-section">
+            <h3>CERTIFICATIONS</h3>
+            <ul class="resume-list">
+              <li>NariSuraksha Mini Project Exhibition – Participation Certificate</li>
+              <li>Getting Started with Cisco Packet Tracer – Networking Academy</li>
+              <li>Multi AI Agent Systems – crewAI</li>
+            </ul>
+          </div>
+
+          <div class="resume-section">
+            <h3>SKILLS</h3>
+            <div class="skill-row"><strong>Programming Languages:</strong><span>Java, C, Kotlin, Python</span></div>
+            <div class="skill-row"><strong>Web Technologies:</strong><span>HTML</span></div>
+            <div class="skill-row"><strong>Tools &amp; Platforms:</strong><span>GitHub, Android Studio, Firebase, Flask</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="page-biodata" class="page document-page">
+      <div class="document-shell">
+        <div class="document-top reveal">
+          <div>
+            <p class="section-kicker">PROFILE / 02</p>
+            <h1 class="page-title">Bio-<span>data</span></h1>
+            <p class="page-subtitle">Personal, family and academic information.</p>
+          </div>
+        </div>
+
+        <article class="biodata-sheet reveal">
+          <div class="bio-banner">
+            <div>
+              <p class="section-kicker">BIO-DATA</p>
+              <h2>Avisha<span>.</span></h2>
+              <p>Computer Science and Engineering</p>
+            </div>
+            <div class="bio-monogram" aria-hidden="true">A.</div>
+          </div>
+
+          <div class="bio-grid">
+            <section class="bio-card">
+              <div class="bio-card-heading"><span class="card-number">01</span><h3>Personal Information</h3></div>
+              <dl class="detail-list">
+                <div><dt>Name</dt><dd>Avisha</dd></div>
+                <div><dt>Date of Birth</dt><dd>19 April 2006</dd></div>
+                <div><dt>Gender</dt><dd>Female</dd></div>
+                <div><dt>Nationality</dt><dd>Indian</dd></div>
+                <div><dt>Languages Known</dt><dd>English, Kannada</dd></div>
+              </dl>
+            </section>
+
+            <section class="bio-card">
+              <div class="bio-card-heading"><span class="card-number">02</span><h3>Family Information</h3></div>
+              <dl class="detail-list">
+                <div><dt>Father's Name</dt><dd>Ashoka Poojary</dd></div>
+                <div><dt>Mother's Name</dt><dd>Sharada</dd></div>
+              </dl>
+            </section>
+
+            <section class="bio-card bio-card-wide">
+              <div class="bio-card-heading"><span class="card-number">03</span><h3>Academic Information</h3></div>
+              <dl class="detail-list">
+                <div><dt>Qualification</dt><dd>Bachelor of Engineering</dd></div>
+                <div><dt>Branch</dt><dd>Computer Science and Engineering</dd></div>
+                <div><dt>Engineering College</dt><dd>SMVITM, Bantakal</dd></div>
+                <div><dt>PUC College</dt><dd>PRN Amratha Bharathi PU College, Hebri</dd></div>
+                <div><dt>PUC Percentage</dt><dd>91%</dd></div>
+                <div><dt>School</dt><dd>Karnataka Public School, Kokkarne</dd></div>
+                <div><dt>SSLC Percentage</dt><dd>94%</dd></div>
+              </dl>
+            </section>
+
+            <section class="bio-card">
+              <div class="bio-card-heading"><span class="card-number">04</span><h3>Programming Skills</h3></div>
+              <div class="tag-list"><span>Java</span><span>C</span><span>Kotlin</span><span>Python</span></div>
+            </section>
+
+            <section class="bio-card">
+              <div class="bio-card-heading"><span class="card-number">05</span><h3>Hobbies</h3></div>
+              <ul class="hobby-list"><li>Dancing</li><li>Listening to Music</li><li>Learning New Technologies</li></ul>
+            </section>
+
+            <section class="bio-card bio-card-wide">
+              <div class="bio-card-heading"><span class="card-number">06</span><h3>Online Profiles</h3></div>
+              <div class="profile-links">
+                <a href="https://github.com/avishapoojary19" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>github.com/avishapoojary19 ↗</strong></a>
+                <a href="https://www.linkedin.com/in/avisha-poojary-ba141a367" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>linkedin.com/in/avisha-poojary-ba141a367 ↗</strong></a>
+              </div>
+            </section>
+          </div>
+
+          <div class="declaration">
+            <h3>DECLARATION</h3>
+            <p>I hereby declare that the information provided above is true to the best of my knowledge.</p>
+            <span class="signature">Avisha</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> Avisha</span>
+    <span>Computer Science Engineering Student</span>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
